@@ -113,6 +113,12 @@
         - Players will be allowed to deposit every item they own in the house.
 - [ ] Business System
     - Includes: Dynamic Door System(Type: Business Door)
+    - Types: Convenient Store, Marketplace, Restaurant, Guns, ammunition and armor store, Night clubs(Although I don't know how to make this work yet), Casino(In the long run yes this will come out), Hardware store, Phone store(Yes there will be phone brands inside the game, the same thing to do, can send message and everything but will have different other things inside, it's a surprise you'll see), Telephone and fax(so to make things easy a telephone and fax will be delivered to a house at the same time, a message can be saved through the telephone which a person can read and also the fax machine will also have its own function)
+     - Can be locked
+     - Has pass code
+     - Has its own safe
+     - Robbery able(on the long run yes, I just want to make everything functional first)
+     - Delivery dependent(on the long run yes, since on the start there would be less people and delivery system would be stupid and make business less appealing in the start)
 - [ ] Vehicle System
     - Will have fuel system
     - Manual Vehicle settings
