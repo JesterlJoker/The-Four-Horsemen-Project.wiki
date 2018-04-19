@@ -2,6 +2,8 @@
 - [x] Login / Registration System
     - Includes: Email system, referral system, birthdate system
     - Uses MySQL if enabled else SQLite(Not yet implemented)
+- [ ] Discord bot system
+    - This will use Jokers algorithm's, explained below (Still a learning curve but will eventually work sooner than later)
 - [ ] Item System
     - Will be added after Business System is finished
     - Food List:(Food list can still be updated. I can add what you want just create an issue as a suggestion)
