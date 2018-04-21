@@ -1,3 +1,13 @@
+- No Roleplay Names as Username
+        - What this indicates is that username should not have underscores '_' on them. Out of all the special characters its the only special character not allowed
+- No Special Characters for Roleplay Name
+        - Any special character will not be allowed as a Firstname or Lastname or even a Middlename for the server. We will not allow names that doesn't even is possible in real life. Make real names for yourself.
+- Lastnames should not be the same
+        - Except for two circumstances
+        - In Marriage given that you are the woman and your Middlename is indicated
+        - Family member, no not gang family but a literal family member may it be an adopted basis or you joined the server as a family member of a married couple becoming their child or children.
+- Firstname in the same family should not have the same name
+        - This is just common sense but I'll put it for those who have the Joker mentality.
 - No Random Deathmatching
         - Ones you are on the street killing an innocent bystander is not allowed, unless the server is on deathmatch mode(will be explained thoroughly in the future)
         - This rule will include: spawn killing, weapon testing(without permission)
