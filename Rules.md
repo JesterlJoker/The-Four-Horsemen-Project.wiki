@@ -13,35 +13,39 @@
         
         - This is just common sense but I'll put it for those who have the Joker mentality.
 - No Random Deathmatching
+        
         - Ones you are on the street killing an innocent bystander is not allowed, unless the server is on deathmatch mode(will be explained thoroughly in the future)
         - This rule will include: spawn killing, weapon testing(without permission)
         - An exclusion from this rule is: On RP yet opposing RP'er does not commit to the RP(i.e Robbery RP, Hostage RP, etc)
-    - No Forcing to RP
+- No Forcing to RP
+        
         - Telling a person to do something that they are not capabale or allowed to do.(i.e A non-allowed person to hold a gun to do a holdup stance, forcing people to do something without a situation, situations like: holdup, or roberry)
-    - No Metagaming or Impossible RP
+- No Metagaming or Impossible RP
+        
         - Doing something or telling something to do something that is not possible in real life(i.e to Fly)
-    - No cheating
+- No cheating
+        
         - Both admins nor players are not allowed to cheat, even using special commands to win something is also not allowed.
         - Hunted in god mode is literally illegal
-    - No spamming
+- No spamming
         - It says it all
-    - No asking of Adminship
+- No asking of Adminship
         - It says it all
-    - Doing Bugs is not allowed
+- Doing Bugs is not allowed
         - Although the server is sporting anti-bug script, any other bug not under the protection of said bug will not be allowed in the server.
-    - No constant jumping
+- No constant jumping
         - Although this is metagaming, this rule is always broken by players so saying it again is a must.
-    - Helliblading is not illegal but not recommended
+- Helliblading is not illegal but not recommended
         - This rule is well thought and has a reason. The word strategy is a win game. If your strategy is good then its a victory no matter how cheap it is, it is still a win. Now during roleplay this is allowed but not recommended, if the person is lower than than helliblade itself, if the helliblade will pass through objects and damaging the person inside, three if a person is within the helliblade range but the side of the copter will be hitting an object.
-    - No carpark
+- No carpark
         - Its obvious, car parking is stupid and super illegal. It kills the word fun!
-    - No random car ramming
+- No random car ramming
         - Car ramming is allowed only if there is a reason. A car chase, escaping arrest, spinning a criminal's car or deathmatch mode
-    - No escaping
+- No escaping
         - It says it all
-    - No suicide when being chased by cops
+- No suicide when being chased by cops
         - It says it all
-    - There will be changes to the rules that will apply to the standard of the said gamemode
+- There will be changes to the rules that will apply to the standard of the said gamemode
 
     The rules above which will be broken by everyone and anyone in the server will be having a big penalty. Of which if an admin has been caught three times will get him demoted.
 
