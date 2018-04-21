@@ -1,6 +1,6 @@
-- No Roleplay Names as Username
+- No Roleplay Names as Username 
         - What this indicates is that username should not have underscores '_' on them. Out of all the special characters its the only special character not allowed
-- No Special Characters for Roleplay Name
+- No Special Characters for Roleplay Name 
         - Any special character will not be allowed as a Firstname or Lastname or even a Middlename for the server. We will not allow names that doesn't even is possible in real life. Make real names for yourself.
 - Lastnames should not be the same
         - Except for two circumstances
