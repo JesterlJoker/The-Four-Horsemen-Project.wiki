@@ -19,6 +19,7 @@
    - Jester System or the System Checker
    - Joker System or the Player Checker
    - Earl System or the Overall system. If one of the other system fails Earl System will overrule
+- SQLite saving system finalized
 #### Version Remarks:
 > Okay I may have strayed from just the login and registration system but this is a must. I think all in all the other sets added will make a good addition in to the server specially its security. I've tested every false positive that the three systems might have but found none so far. Well its still a small part of the script so I think there will be errors and bugs to fix.
 
