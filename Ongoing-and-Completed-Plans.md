@@ -1,6 +1,6 @@
-![Progress](http://progressed.io/bar/1?title=progress)
-- Since SQLite was a bit off because of dozen testings on escape string, I gave up and would proceed to using y_ini and MySQL by pBlueG
-- [ ] Login / Registration System
+![Progress](http://progressed.io/bar/5?title=progress)
+- I have been off lately, I changed the saving system to sqlite but I won't tell which one though.
+- [x] Login / Registration System
     - Includes: Email system, referral system, birthdate system
 - [ ] Discord bot system
     - This will use Jokers algorithm's, explained below (Still a learning curve but will eventually work sooner than later)
