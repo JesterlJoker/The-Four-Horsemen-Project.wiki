@@ -1,4 +1,5 @@
 ![Progress](http://progressed.io/bar/5?title=progress)
+Current Version 0.1.1 Alpha
 - I have been off lately, I changed the saving system to sqlite but I won't tell which one though.
 - [x] Login / Registration System
     - Includes: Email system, referral system, birthdate system
